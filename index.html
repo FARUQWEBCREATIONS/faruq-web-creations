@@ -4,204 +4,234 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Faruq Web Creations - Websites, AI solutions, graphics, video editing and digital services.">
   <title>Faruq Web Creations | Digital Solutions</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="header">
-    <div class="container nav-container">
+    <nav class="navbar">
       <a href="#home" class="logo">FARUQ <span>WEB CREATIONS</span></a>
 
-      <nav class="navbar">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+      <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
+
+    <!-- HOME -->
     <section class="hero" id="home">
-      <div class="container hero-content">
-        <p class="gold-text">CREATIVE DIGITAL SOLUTIONS</p>
+      <div class="hero-content">
+        <p class="eyebrow">CREATIVE DIGITAL SOLUTIONS</p>
         <h1>We Build Your <span>Digital Future.</span></h1>
         <p>
-          Professional websites, AI content, graphic design, video editing
-          and digital solutions to help your ideas grow.
+          Professional websites, AI content, graphic design,
+          video editing and digital solutions to help your ideas grow.
         </p>
+
         <div class="hero-buttons">
           <a href="#contact" class="btn">Start a Project</a>
-          <a href="#services" class="btn btn-outline">Explore Services</a>
+          <a href="#services" class="btn outline">Explore Services</a>
         </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="orbit">✦</div>
+        <h2>FARUQ</h2>
+        <p>CREATIVE DIGITAL SOLUTIONS</p>
+        <div class="hero-symbol">FWC</div>
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section about" id="about">
-      <div class="container">
-        <p class="gold-text">WHO WE ARE</p>
-        <h2>About <span>Us</span></h2>
-        <p>
-          Faruq Web Creations provides creative and reliable digital services
-          for individuals, students and businesses. Our goal is to help you
-          build your online presence and bring your ideas to life.
-        </p>
-      </div>
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>About <span>Us</span></h2>
+      <p>
+        Faruq Web Creations provides creative and reliable digital services
+        for individuals, students and businesses. Our goal is to help you
+        build your online presence and bring your ideas to life.
+      </p>
     </section>
 
+    <!-- SERVICES -->
     <section class="section services" id="services">
-      <div class="container">
-        <p class="gold-text">WHAT WE OFFER</p>
-        <h2>Our <span>Services</span></h2>
+      <p class="eyebrow">WHAT WE OFFER</p>
+      <h2>Our <span>Services</span></h2>
 
-        <div class="services-grid">
-          <div class="service-card">
-            <h3>Website Creation</h3>
-            <p>Modern and responsive websites for businesses, schools and individuals.</p>
-          </div>
+      <div class="service-grid">
 
-          <div class="service-card">
-            <h3>AI Content Creation</h3>
-            <p>Creative content, captions, business ideas and digital writing.</p>
-          </div>
-
-          <div class="service-card">
-            <h3>Graphic Design</h3>
-            <p>Professional flyers, posters, banners and brand designs.</p>
-          </div>
-
-          <div class="service-card">
-            <h3>Online Tutoring</h3>
-            <p>Online learning support and lessons to help students improve.</p>
-          </div>
-
-          <div class="service-card">
-            <h3>Video Editing</h3>
-            <p>Engaging video editing for adverts, promotions and social media.</p>
-          </div>
-
-          <div class="service-card">
-            <h3>Data Analysis</h3>
-            <p>Organising, analysing and presenting data in clear formats.</p>
-          </div>
+        <div class="service-card">
+          <h3>Website Creation</h3>
+          <p>Modern and responsive websites for businesses, schools and individuals.</p>
         </div>
+
+        <div class="service-card">
+          <h3>AI Content Creation</h3>
+          <p>Creative content, captions, business ideas and digital writing.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Graphic Design</h3>
+          <p>Professional flyers, posters, banners and brand designs.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Online Tutoring</h3>
+          <p>Online learning support and lessons to help students improve.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Video Editing</h3>
+          <p>Engaging video editing for adverts, promotions and social media.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Data Analysis</h3>
+          <p>Organising, analysing and presenting data in clear formats.</p>
+        </div>
+
       </div>
     </section>
 
+    <!-- VIDEO GALLERY -->
+    <section class="section videos" id="videos">
+      <p class="eyebrow">WATCH OUR WORK</p>
+      <h2>Our <span>Video Gallery</span></h2>
+
+      <p class="section-intro">
+        Explore our videos, creative projects and advertisements.
+        Click any video to watch it on YouTube.
+      </p>
+
+      <div class="video-grid" id="videoGrid">
+        <p>Our videos will appear here soon.</p>
+      </div>
+    </section>
+
+    <!-- PRICING -->
     <section class="section pricing" id="pricing">
-      <div class="container">
-        <p class="gold-text">OUR SERVICE RATES</p>
-        <h2>Affordable <span>Pricing</span></h2>
-        <p>Choose a service and contact us to get started.</p>
+      <p class="eyebrow">OUR SERVICE RATES</p>
+      <h2>Affordable <span>Pricing</span></h2>
+      <p class="section-intro">Choose a service and contact us to get started.</p>
 
-        <div class="pricing-grid">
+      <div class="pricing-grid">
 
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>Website Creation</h3>
-            <p class="old-price">₦350,000</p>
-            <h2 class="price">₦280,000</h2>
-            <ul>
-              <li>Professional website design</li>
-              <li>Mobile-friendly layout</li>
-              <li>Contact section</li>
-              <li>Basic website setup</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Website%20Creation">Order Now</a>
-          </div>
-
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>AI Content Creation</h3>
-            <p class="old-price">₦60,000</p>
-            <h2 class="price">₦45,000</h2>
-            <ul>
-              <li>Creative content</li>
-              <li>Business captions</li>
-              <li>Content ideas</li>
-              <li>Writing assistance</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20AI%20Content%20Creation">Order Now</a>
-          </div>
-
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>Graphic Design</h3>
-            <p class="old-price">₦35,000</p>
-            <h2 class="price">₦28,000</h2>
-            <ul>
-              <li>Flyer design</li>
-              <li>Poster design</li>
-              <li>Business graphics</li>
-              <li>Creative branding</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Graphic%20Design">Order Now</a>
-          </div>
-
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>Online Tutoring</h3>
-            <p class="old-price">₦40,000</p>
-            <h2 class="price">₦32,000</h2>
-            <ul>
-              <li>Online lessons</li>
-              <li>Learning support</li>
-              <li>Study guidance</li>
-              <li>Academic assistance</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Online%20Tutoring">Order Now</a>
-          </div>
-
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>Video Editing</h3>
-            <p class="old-price">₦60,000</p>
-            <h2 class="price">₦48,000</h2>
-            <ul>
-              <li>Video editing</li>
-              <li>Business adverts</li>
-              <li>Social media videos</li>
-              <li>Promotional videos</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Video%20Editing">Order Now</a>
-          </div>
-
-          <div class="price-card">
-            <span class="offer">SPECIAL OFFER</span>
-            <h3>Data Analysis</h3>
-            <p class="old-price">₦100,000</p>
-            <h2 class="price">₦80,000</h2>
-            <ul>
-              <li>Data organisation</li>
-              <li>Data interpretation</li>
-              <li>Charts and reports</li>
-              <li>Presentation of findings</li>
-            </ul>
-            <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Data%20Analysis">Order Now</a>
-          </div>
-
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>Website Creation</h3>
+          <p class="old-price">₦350,000</p>
+          <h2 class="price">₦280,000</h2>
+          <ul>
+            <li>Professional website design</li>
+            <li>Mobile-friendly layout</li>
+            <li>Contact section</li>
+            <li>Basic website setup</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Website%20Creation">Order Now</a>
         </div>
+
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>AI Content Creation</h3>
+          <p class="old-price">₦60,000</p>
+          <h2 class="price">₦45,000</h2>
+          <ul>
+            <li>Creative content</li>
+            <li>Business captions</li>
+            <li>Content ideas</li>
+            <li>Writing assistance</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20AI%20Content%20Creation">Order Now</a>
+        </div>
+
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>Graphic Design</h3>
+          <p class="old-price">₦35,000</p>
+          <h2 class="price">₦28,000</h2>
+          <ul>
+            <li>Flyer design</li>
+            <li>Poster design</li>
+            <li>Business graphics</li>
+            <li>Creative branding</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Graphic%20Design">Order Now</a>
+        </div>
+
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>Online Tutoring</h3>
+          <p class="old-price">₦40,000</p>
+          <h2 class="price">₦32,000</h2>
+          <ul>
+            <li>Online lessons</li>
+            <li>Learning support</li>
+            <li>Study guidance</li>
+            <li>Academic assistance</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Online%20Tutoring">Order Now</a>
+        </div>
+
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>Video Editing</h3>
+          <p class="old-price">₦60,000</p>
+          <h2 class="price">₦48,000</h2>
+          <ul>
+            <li>Video editing</li>
+            <li>Business adverts</li>
+            <li>Social media videos</li>
+            <li>Promotional videos</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Video%20Editing">Order Now</a>
+        </div>
+
+        <div class="price-card">
+          <span class="offer">SPECIAL OFFER</span>
+          <h3>Data Analysis</h3>
+          <p class="old-price">₦100,000</p>
+          <h2 class="price">₦80,000</h2>
+          <ul>
+            <li>Data organisation</li>
+            <li>Data interpretation</li>
+            <li>Charts and reports</li>
+            <li>Presentation of findings</li>
+          </ul>
+          <a class="btn" href="https://wa.me/2348033243153?text=I%20am%20interested%20in%20Data%20Analysis">Order Now</a>
+        </div>
+
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section contact" id="contact">
-      <div class="container">
-        <p class="gold-text">LET'S WORK TOGETHER</p>
-        <h2>Contact <span>Us</span></h2>
-        <p>Have a project or need any of our services? Contact us today.</p>
-
-        <p><strong>WhatsApp:</strong> 08033243153</p>
+      <p class="eyebrow">LET'S WORK TOGETHER</p>
+      <h2>Contact <span>Us</span></h2>
+      <p>Have a project or need any of our services? Contact us today.</p>
+      <div class="contact-details">
+        <h3>WhatsApp</h3>
+        <p>08033243153</p>
         <a class="btn" href="https://wa.me/2348033243153?text=Hello%20Faruq%20Web%20Creations.%20I%20want%20to%20make%20an%20enquiry.">
           Chat With Us on WhatsApp
         </a>
       </div>
     </section>
+
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Faruq Web Creations. All Rights Reserved.</p>
+  <footer>
+    <p>© <span id="year">2026</span> Faruq Web Creations. All Rights Reserved.</p>
   </footer>
 
   <script src="script.js"></script>
