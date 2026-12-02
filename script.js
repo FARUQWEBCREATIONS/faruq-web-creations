@@ -14,31 +14,14 @@ if (menuBtn && navLinks) {
   });
 }
 
-// Update copyright year
 const year = document.getElementById("year");
-
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
-
-// VIDEO GALLERY
-// Add your YouTube videos inside this list.
+if (year) year.textContent = new Date().getFullYear();
 
 const videos = [
   {
-    title: "Welcome to Faruq Web Creations",
-    description: "Discover our creative digital solutions.",
-    youtubeId: "YOUR_VIDEO_ID"
-  },
-  {
-    title: "Our Creative Projects",
-    description: "Explore our digital work.",
-    youtubeId: "YOUR_VIDEO_ID"
-  },
-  {
-    title: "Digital Solutions and Services",
-    description: "See what we can create for you.",
-    youtubeId: "YOUR_VIDEO_ID"
+    title: "Short Biology Lesson – Understanding Photosynthesis",
+    description: "Learn about photosynthesis in this short biology lesson.",
+    youtubeId: "P5ovBvV--gs"
   }
 ];
 
@@ -48,24 +31,17 @@ if (videoGrid) {
   videoGrid.innerHTML = "";
 
   videos.forEach(function (video) {
-    if (!video.youtubeId || video.youtubeId === "YOUR_VIDEO_ID") {
-      return;
-    }
-
     const card = document.createElement("article");
     card.className = "video-card";
 
     const thumbnail = document.createElement("a");
     thumbnail.className = "video-thumbnail";
-    thumbnail.href = "https://www.youtube.com/watch?v=" +
-      encodeURIComponent(video.youtubeId);
+    thumbnail.href = "https://www.youtube.com/watch?v=" + video.youtubeId;
     thumbnail.target = "_blank";
     thumbnail.rel = "noopener noreferrer";
-    thumbnail.setAttribute("aria-label", "Watch " + video.title + " on YouTube");
 
     const image = document.createElement("img");
-    image.src = "https://img.youtube.com/vi/" +
-      encodeURIComponent(video.youtubeId) + "/hqdefault.jpg";
+    image.src = "https://img.youtube.com/vi/" + video.youtubeId + "/hqdefault.jpg";
     image.alt = video.title;
     image.loading = "lazy";
 
@@ -98,12 +74,6 @@ if (videoGrid) {
 
     card.appendChild(thumbnail);
     card.appendChild(info);
-
     videoGrid.appendChild(card);
   });
-
-  if (!videoGrid.children.length) {
-    videoGrid.innerHTML =
-      '<p class="video-empty">Our videos will appear here soon.</p>';
-  }
 }
