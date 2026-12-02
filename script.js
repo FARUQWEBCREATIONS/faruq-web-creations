@@ -15,7 +15,7 @@ if (menuBtn && navLinks) {
   });
 }
 
-// Automatically update copyright year
+// Copyright year
 const year = document.getElementById("year");
 if (year) {
   year.textContent = new Date().getFullYear();
@@ -27,10 +27,15 @@ const videos = [
     title: "Short Biology Lesson – Understanding Segmentation",
     description: "Learn about segmentation in this short biology lesson.",
     youtubeId: "P5ovBvV--gs"
+  },
+  {
+    title: "FARUQ WEB CREATIONS – Your Digital Solutions Partner",
+    description: "Discover our website creation, app development, AI solutions, graphic design and other digital services.",
+    youtubeId: "zEX_a6Jth6g"
   }
 ];
 
-// Display videos on the website
+// Display videos
 const videoGrid = document.getElementById("videoGrid");
 
 if (videoGrid) {
