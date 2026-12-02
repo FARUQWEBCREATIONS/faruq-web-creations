@@ -2,6 +2,7 @@
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
+// Mobile navigation
 if (menuBtn && navLinks) {
   menuBtn.addEventListener("click", function () {
     navLinks.classList.toggle("show");
@@ -14,17 +15,22 @@ if (menuBtn && navLinks) {
   });
 }
 
+// Automatically update copyright year
 const year = document.getElementById("year");
-if (year) year.textContent = new Date().getFullYear();
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
 
+// YouTube videos
 const videos = [
   {
-    title: "Short Biology Lesson – Understanding Photosynthesis",
-    description: "Learn about photosynthesis in this short biology lesson.",
+    title: "Short Biology Lesson – Understanding Segmentation",
+    description: "Learn about segmentation in this short biology lesson.",
     youtubeId: "P5ovBvV--gs"
   }
 ];
 
+// Display videos on the website
 const videoGrid = document.getElementById("videoGrid");
 
 if (videoGrid) {
@@ -74,6 +80,7 @@ if (videoGrid) {
 
     card.appendChild(thumbnail);
     card.appendChild(info);
+
     videoGrid.appendChild(card);
   });
 }
