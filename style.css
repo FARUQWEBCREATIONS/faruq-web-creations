@@ -503,3 +503,31 @@ footer p {
     font-size: 17px;
   }
 }
+/* BRAND LOGO */
+.logo img {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* WEBSITE ADVERTISEMENT VIDEO */
+.website-ad {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.website-ad video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 550px) {
+  .logo img {
+    width: 170px;
+  }
+}
